@@ -1,0 +1,41 @@
+color_id,color_name,description,rgb,hex,sheen,suitability
+1,Deep Blue,"A deep and intense shade of blue.",(0, 0, 139),#00008B,matte,interior wall
+2,Sky Blue,"A light and airy blue like the sky.",(135, 206, 235),#87CEEB,satin,interior wall
+3,Crimson Red,"A rich and vibrant red color.",(220, 20, 60),#DC143C,gloss,interior wall
+4,Burgundy,"A dark red with hints of purple.",(128, 0, 32),#800020,matte,wood
+5,Light Green,"A pale and fresh green.",(144, 238, 144),#90EE90,satin,interior wall
+6,Forest Green,"A dark and lush green reminiscent of a forest.",(34, 139, 34),#228B22,gloss,exterior wall
+7,Golden Yellow,"A bright and cheerful yellow with a golden hue.",(255, 215, 0),#FFD700,matte,interior wall
+8,Pale Yellow,"A soft and delicate light yellow.",(255, 255, 224),#FFFFE0,satin,interior wall
+9,Burnt Orange,"A warm and earthy orange with a slightly brownish tone.",(204, 85, 0),#CC5500,gloss,exterior wall
+10,Peach,"A soft and delicate orange-pink color.",(255, 218, 185),#FFDAB9,matte,interior wall
+11,Lavender,"A pale purple with a hint of blue.",(230, 230, 250),#E6E6FA,satin,interior wall
+12,Plum,"A rich and deep purple color.",(128, 0, 128),#800080,gloss,wood
+13,Silver,"A metallic gray with a subtle shine.",(192, 192, 192),#C0C0C0,matte,metal
+14,Charcoal Gray,"A dark and sophisticated gray.",(47, 79, 79),#2F4F4F,satin,metal
+15,Off-White,"A slightly warm and soft white.",(245, 245, 220),#F5F5DC,gloss,interior wall
+16,Beige,"A neutral and warm light brown.",(245, 245, 245),#F5F5F5,matte,interior wall
+17,Teal,"A dark greenish-blue color.",(0, 128, 128),#008080,satin,exterior wall
+18,Magenta,"A vibrant and purplish-red color.",(255, 0, 255),#FF00FF,gloss,interior wall
+19,Olive Green,"A muted and earthy green.",(128, 128, 0),#808000,matte,wood
+20,Turquoise,"A bright bluish-green color.",(64, 224, 208),#40E0D0,satin,interior wall
+21,Brick Red,"A reddish-brown color resembling a brick.",(156, 102, 31),#9C661F,gloss,exterior wall
+22,Mustard Yellow,"A dark and slightly brownish yellow.",(255, 219, 88),#FFDB58,matte,interior wall
+23,Coral,"A pinkish-orange color.",(255, 127, 80),#FF7F50,satin,interior wall
+24,Navy Blue,"A very dark shade of blue.",(0, 0, 128),#000080,gloss,exterior wall
+25,Lime Green,"A bright and vibrant yellowish-green.",(50, 205, 50),#32CD32,matte,interior wall
+26,Slate Gray,"A medium-dark gray with a bluish tint.",(112, 128, 144),#708090,satin,metal
+27,Tan,"A light brown color.",(210, 180, 140),#D2B48C,gloss,wood
+28,Aqua,"A light blue-green color.",(0, 255, 255),#00FFFF,matte,interior wall
+29,Maroon,"A dark brownish-red color.",(128, 0, 0),#800000,satin,wood
+30,Indigo,"A deep purplish-blue color.",(75, 0, 130),#4B0082,gloss,interior wall
+31,Salmon,"A pinkish-orange color, lighter than coral.",(250, 128, 114),#FA8072,matte,interior wall
+32,Violet,"A bluish-purple color.",(238, 130, 238),#EE82EE,satin,interior wall
+33,Khaki,"A light brownish-yellow color.",(240, 230, 140),#F0E68C,gloss,exterior wall
+34,Olive Drab,"A dark yellowish-green color.",(107, 142, 35),#6B8E23,matte,wood
+35,Sky Magenta,"A bright pinkish-purple.",(207, 16, 224),#CF10E0,satin,interior wall
+36,Sea Green,"A grayish-green color.",(46, 139, 87),#2E8B57,gloss,exterior wall
+37,Chocolate,"A dark brown color.",(210, 105, 30),#D2691E,matte,wood
+38,Steel Blue,"A grayish-blue color.",(70, 130, 180),#4682B4,satin,metal
+39,Tomato Red,"A bright reddish-orange color.",(255, 99, 71),#FF6347,gloss,interior wall
+40,Medium Purple,"A moderate shade of purple.",(147, 112, 219),#9370DB,matte,interior wall
